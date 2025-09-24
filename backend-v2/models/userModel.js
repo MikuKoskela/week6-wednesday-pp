@@ -64,4 +64,16 @@ const userSchema = new Schema({
 //   return user
 // }
 
+
+
+
+// The purpose userSchema.statics.login in userModel.js:
+//   - Checking that there are no empty strings / data 
+//   - Handles user authentication, check that email is correct as well as password
+
+
+// "this" is used when defining statin method in schema. User.findOne() can't be used inside the User schema since it's not defined there yet.
+
+// BCRYPT is part of the logick to classify and the logick part  of user handling is in controller. Model has only the formation or schema and structure.
+// in our project we have only the chema and structure in the models
 module.exports = mongoose.model('User', userSchema)
